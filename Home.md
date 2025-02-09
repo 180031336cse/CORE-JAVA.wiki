@@ -8,6 +8,6 @@ CORE JAVA
 4. But Byte code is platform independent it can be run on anywhere.
 5. JDK = JAVA DEVELOPMENT KIT contains => JRE => JVM + Libraries.
 6. JRE = JAVA RUN TIME ENVIRONMENT contains "JVM" + "Libraries".
-7. 
+7. JAVA is Write once run anywhere = "WORA"
 
 
